@@ -24,7 +24,7 @@ lxml==4.9.3
 html5lib==1.1
 
 # Security & Networking
-dnspython==2.4.2
+dnspython==2.9.2
 cryptography==41.0.8
 certifi==2023.11.17
 python-jose[cryptography]==3.3.0
