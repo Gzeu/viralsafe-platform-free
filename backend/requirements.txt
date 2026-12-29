@@ -53,4 +53,4 @@ black==23.11.0
 flake8==6.1.0
 
 # Rate Limiting & Security
-slowapi==0.1.9
+slowapi==0.1.10
