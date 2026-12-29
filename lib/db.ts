@@ -2,10 +2,6 @@ import mongoose from 'mongoose'
 
 const MONGODB_URI = process.env.MONGODB_URI
 
-if (!MONGODB_URI) {
-  throw new Error('MONGODB_URI is missing')
-}
-
 let cached = (global as any)._mongoose
 
 if (!cached) {
@@ -13,6 +9,7 @@ if (!cached) {
 }
 
 export async function dbConnect() {
+  if (!MONGODB_URI) throw new Error('MONGODB_URI is missing');
   if (cached.conn) return cached.conn
   
   if (!cached.promise) {
