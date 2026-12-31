@@ -2,7 +2,7 @@ module.exports = {
   plugins: {
     tailwindcss: {},
     autoprefixer: {
-      flexbox: 'osx 26-20',
+      flexbox: 'os x 26-20',
     },
   },
 }
